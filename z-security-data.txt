@@ -1,0 +1,57 @@
+api data >>> https://fd4801ee-b7d6-4cf0-87ad-f051cf46db61-00-2r44nuibwym0c.pike.replit.dev/api/blogs
+
+https://replit.com/@balhu1819/Bhairab-Constructions-Developers
+
+pnmp run dev for start the server frontend
+in cd artifacts\bhairab-constructions 
+pnpm run dev
+
+pnmp run dev for start the server backend
+cd C:\Mohan\Bhairab\Bhairab-Constructions-Developers\artifacts\api-server
+pnpm run dev
+
+
+
+
+
+******************* - - - - - - - - - - - = = = = = = =  ----- -- - - - - - - - ****************************
+
+add scroll top when page starts from between the pages 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+******************* - - - - - - - - - - - = = = = = = =  ----- -- - - - - - - - ****************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
