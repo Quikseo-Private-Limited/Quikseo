@@ -1,0 +1,725 @@
+Quikseo
+Premium Website UI/UX Design Brief
+Project Overview
+
+Design a premium, modern, elegant, and highly trustworthy website for Quikseo.
+
+The company provides complete construction and real estate solutions.
+
+Services
+Residential Construction
+Commercial Construction
+House Design (2D & 3D)
+Interior Design
+Architecture
+Plot Buy & Sell
+Renovation
+Structural Consultation
+Project Management
+Government Approvals
+Design Style
+
+The website should feel similar to premium builders like:
+
+Sobha
+Prestige Group
+Godrej Properties
+DLF
+Brigade
+Tata Housing
+
+Important: Do not copy these websites. Instead, create an original design inspired by their premium look and feel.
+
+The visual style should communicate:
+
+Luxury
+Professionalism
+Trust
+Modern engineering
+Premium real estate
+High-quality craftsmanship
+Target Audience
+Families building their dream home
+Land owners
+Real estate investors
+Commercial clients
+NRIs
+Apartment buyers
+Villa buyers
+Plot buyers
+Color Palette
+
+Primary
+
+Navy Blue
+#0F2C59
+
+Secondary
+
+Gold
+#D4AF37
+
+Background
+
+White
+#FFFFFF
+
+Section Background
+
+#F8F9FA
+
+Dark Text
+
+#222222
+
+Success
+
+#2E7D32
+
+Danger
+
+#D32F2F
+Typography
+
+Heading
+
+Poppins Bold
+
+Body
+
+Inter Regular
+
+Buttons
+
+Poppins Medium
+
+Icon Style
+
+Modern Outline Icons
+
+Consistent stroke width
+
+Use Font Awesome or Lucide style icons.
+
+Design Principles
+
+Lots of white space
+
+Large hero images
+
+Luxury feeling
+
+Rounded corners
+
+Soft shadows
+
+Glassmorphism where appropriate
+
+Smooth gradients
+
+Minimal icons
+
+Clean cards
+
+Large typography
+
+Professional photography
+
+Grid
+
+Desktop
+
+1440 px
+
+12-column grid
+
+Tablet
+
+768 px
+
+Mobile
+
+390 px
+
+Pages
+1. Home
+
+Hero Banner
+
+Large luxury house image
+
+Heading
+
+Building Your Dream Home Starts Here
+
+Buttons
+
+Get Free Estimate
+
+Book Site Visit
+
+Background
+
+Luxury villa
+
+Construction workers
+
+Blue overlay
+
+Below Hero
+
+Statistics
+
+150+
+
+Projects
+
+500+
+
+Happy Clients
+
+10+
+
+Years Experience
+
+25+
+
+Professional Team
+
+Services Section
+
+Cards
+
+Residential Construction
+
+Commercial Construction
+
+Architecture
+
+Interior Design
+
+Plot Buy & Sell
+
+Renovation
+
+Each card
+
+Large icon
+
+Title
+
+Short description
+
+Read More button
+
+Hover animation
+
+Featured Projects
+
+Luxury card layout
+
+Image
+
+Location
+
+Area
+
+Budget
+
+Completion Date
+
+View Details
+
+Construction Process
+
+Timeline
+
+1 Consultation
+
+↓
+
+2 Site Visit
+
+↓
+
+3 Planning
+
+↓
+
+4 Design
+
+↓
+
+5 Estimate
+
+↓
+
+6 Agreement
+
+↓
+
+7 Construction
+
+↓
+
+8 Handover
+
+Testimonials
+
+Luxury cards
+
+Customer photo
+
+Rating
+
+Review
+
+Latest Blogs
+
+Three modern blog cards
+
+Contact CTA
+
+Large background image
+
+Free Consultation
+
+Call Now
+
+WhatsApp
+
+Footer
+
+Logo
+
+Quick Links
+
+Services
+
+Social Icons
+
+Contact
+
+Newsletter
+
+2. About Us
+
+Company Story
+
+Vision
+
+Mission
+
+Why Choose Us
+
+Meet the Team
+
+Achievements
+
+Timeline
+
+Certificates
+
+3. Services
+
+Grid Layout
+
+Each service card
+
+Image
+
+Description
+
+Benefits
+
+CTA
+
+4. Service Details
+
+Banner
+
+Gallery
+
+Description
+
+Process
+
+FAQ
+
+Enquiry Form
+
+Related Services
+
+5. Projects
+
+Masonry Layout
+
+Filters
+
+Residential
+
+Commercial
+
+Villa
+
+Apartment
+
+Interior
+
+Search
+
+Sorting
+
+6. Project Details
+
+Gallery Slider
+
+Project Overview
+
+Client
+
+Budget
+
+Duration
+
+Location
+
+Features
+
+Materials Used
+
+Progress Timeline
+
+Map
+
+Enquiry Form
+
+7. Properties
+
+Luxury Property Cards
+
+Filters
+
+Location
+
+Price
+
+Area
+
+Bedrooms
+
+Status
+
+Property Details button
+
+8. Property Details
+
+Image Gallery
+
+Overview
+
+Amenities
+
+Google Map
+
+Nearby Locations
+
+Floor Plan
+
+Inquiry Form
+
+9. House Designs
+
+2D Plans
+
+3D Elevations
+
+Luxury Villas
+
+Modern Homes
+
+Traditional Homes
+
+10. Gallery
+
+Grid
+
+Lightbox
+
+Categories
+
+Videos
+
+Drone Photos
+
+11. Blogs
+
+Modern Cards
+
+Search
+
+Categories
+
+Popular Posts
+
+12. Blog Details
+
+Banner
+
+Content
+
+Author
+
+Share
+
+Comments
+
+Related Posts
+
+13. Careers
+
+Open Positions
+
+Benefits
+
+Apply Form
+
+Resume Upload
+
+14. Contact
+
+Map
+
+Phone
+
+WhatsApp
+
+Email
+
+Office Address
+
+Working Hours
+
+Contact Form
+
+15. Get Quote
+
+Step Form
+
+Customer Details
+
+Plot Size
+
+Construction Type
+
+Budget
+
+Timeline
+
+Submit
+
+16. Cost Calculator
+
+Inputs
+
+Plot Size
+
+Floors
+
+Quality
+
+Location
+
+Output
+
+Estimated Cost
+
+Material Estimate
+
+Labor Estimate
+
+17. EMI Calculator
+
+Loan Amount
+
+Interest
+
+Years
+
+Monthly EMI
+
+Admin Panel
+
+Dashboard
+
+Charts
+
+Revenue
+
+Projects
+
+Properties
+
+Leads
+
+Messages
+
+Gallery
+
+Blogs
+
+Users
+
+Settings
+
+Components
+
+Navbar
+
+Mega Menu
+
+Footer
+
+Cards
+
+Forms
+
+Tables
+
+Buttons
+
+Badges
+
+Tabs
+
+Accordion
+
+Timeline
+
+Gallery
+
+Slider
+
+Breadcrumb
+
+Pagination
+
+Modal
+
+Toast
+
+Loading Skeleton
+
+Empty State
+
+404 Illustration
+
+Animations
+
+Fade
+
+Slide
+
+Parallax
+
+Counter
+
+Hover
+
+Sticky Header
+
+Smooth Scroll
+
+Image Zoom
+
+Button Ripple
+
+Responsive
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+Accessibility
+
+WCAG AA
+
+Keyboard Navigation
+
+Alt Text
+
+High Contrast
+
+Readable Fonts
+
+Design System
+
+Buttons
+
+Primary
+
+Secondary
+
+Outline
+
+Danger
+
+Ghost
+
+Inputs
+
+Dropdown
+
+Checkbox
+
+Radio
+
+Switch
+
+Cards
+
+Pricing
+
+Property
+
+Project
+
+Blog
+
+Service
+
+Testimonial
+
+Icons
+
+Spacing
+
+Typography
+
+Colors
+
+Shadows
+
+Border Radius
+
+Deliverables
+
+Create high-fidelity UI designs for:
+
+40+ unique screens
+Desktop, Tablet, and Mobile versions
+Complete Design System (colors, typography, buttons, icons, cards, forms)
+Interactive prototype with page navigation and button states
+Component library with reusable Auto Layout components and variants
+Developer-ready specifications (spacing, measurements, fonts, color tokens)
+Assets prepared for export (SVG icons, optimized images, logos)
+Final Design Goal
+
+The finished website should make visitors feel that Quikseo is a premium, trustworthy company capable of delivering everything from plot purchase to architectural design, construction, interiors, and final handover. The experience should be elegant, modern, fast, and conversion-focused, encouraging visitors to request a quote, book a site visit, or contact the company.
+
+
+Show less
