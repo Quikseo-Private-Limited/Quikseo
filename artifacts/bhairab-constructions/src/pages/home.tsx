@@ -130,7 +130,7 @@ export default function Home() {
             className="max-w-3xl"
           >
             <span className="inline-block py-1 px-3 rounded-full bg-secondary/20 text-secondary border border-secondary/30 text-sm font-semibold tracking-wider mb-6">
-              PREMIUM REAL ESTATE DEVELOPERS
+              PREMIUM REAL ESTATE DEVELOPERS Quikseo 
             </span>
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold text-white leading-[1.1] mb-6 shadow-sm">
               Building Your <span className="text-secondary">Dream Home</span>{" "}
