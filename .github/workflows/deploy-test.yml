@@ -45,6 +45,7 @@ jobs:
           protocol: ftps
           port: 21
           security: strict
+          timeout: 120000
           local-dir: ./artifacts/bhairab-constructions/dist/public/
           server-dir: ${{ secrets.FTP_SERVER_DIR }}
           dangerous-clean-slate: false
