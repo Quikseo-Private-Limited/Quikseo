@@ -387,6 +387,7 @@ export function Navbar() {
 
   const aboutItems = [
     { name: "About Us", href: "/about" },
+    { name: "Index 2", href: "/homeDirect" }, 
     { name: "Portfolio", href: "/gallery" },
     { name: "Blog", href: "/blogs" },
     { name: "SEO Results", href: "/seo-results" },

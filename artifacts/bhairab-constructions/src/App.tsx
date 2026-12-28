@@ -46,6 +46,7 @@ import { addTestimonials } from './pages/admin/addTestimonials';
 import Testimonials from './pages/Testimonials';
 import { SeoResults } from './pages/seo-results';
 import { HireFullTimeResource } from './pages/Hire-full-time-resorce';
+import { HomeDirect } from './pages/homeDirect';
 
 const queryClient = new QueryClient();
 
@@ -98,6 +99,7 @@ function PublicApp() {
         <Route path="/testimonials" component={Testimonials} />
         <Route path="/seo-results" component={SeoResults} />
         <Route path="/hire-full-time-resource" component={HireFullTimeResource} />
+        <Route path="/homeDirect" component={HomeDirect} />
         <Route component={NotFound} />
         {/* <Route path="/services/:slug" component={ServiceDetail} /> */}
       </Switch>
