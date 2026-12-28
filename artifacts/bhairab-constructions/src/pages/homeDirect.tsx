@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { Link } from "wouter";
+// import { Globe, Building2, Users } from "lucide-react";
 import {
   Activity,
   ArrowRight,
@@ -39,6 +40,36 @@ import {
   Zap,
 } from "lucide-react";
 
+
+import {
+  FaLeaf,
+  FaBuilding,
+  FaCar,
+  FaBriefcase,
+  FaHammer,
+  FaShoppingBag,
+  FaTooth,
+  FaShoppingCart,
+  FaGraduationCap,
+  FaTshirt,
+  FaMoneyBill,
+  FaUtensils,
+  FaDice,
+  FaHeartbeat,
+  FaHospital,
+  FaShieldAlt,
+  FaLaptop,
+  FaBalanceScale,
+  FaTruck,
+  FaIndustry,
+  FaFilm,
+  FaHandHoldingHeart,
+//   FaOilWell,
+  FaHome,
+  FaDumbbell,
+  FaPlane,
+} from "react-icons/fa";
+
 const serviceCategories = [
   {
     name: "By service",
@@ -65,61 +96,61 @@ const serviceCategories = [
       "YouTube SEO",
     ],
   },
+{
+  name: "By industry",
+  items: [
+    { name: "Agriculture", icon: FaLeaf },
+    { name: "Architecture", icon: FaBuilding },
+    { name: "Automotive", icon: FaCar },
+    { name: "B2B Services", icon: FaBriefcase },
+    { name: "Construction", icon: FaHammer },
+    { name: "Consumer Goods", icon: FaShoppingBag },
+    { name: "Dental", icon: FaTooth },
+    { name: "Ecommerce", icon: FaShoppingCart },
+    { name: "Education Institutions", icon: FaGraduationCap },
+    { name: "Fashion Retail", icon: FaTshirt },
+    { name: "Fintech", icon: FaMoneyBill },
+    { name: "Food & Beverages", icon: FaUtensils },
+    { name: "Gambling", icon: FaDice },
+    { name: "Health & Wellness", icon: FaHeartbeat },
+    { name: "Healthcare & Hospital", icon: FaHospital },
+    { name: "Insurance", icon: FaShieldAlt },
+    { name: "IT", icon: FaLaptop },
+    { name: "Legal Services", icon: FaBalanceScale },
+    { name: "Logistics", icon: FaTruck },
+    { name: "Manufacturing", icon: FaIndustry },
+    { name: "Media & Entertainment", icon: FaFilm },
+    { name: "Non-profits", icon: FaHandHoldingHeart },
+    // { name: "Oil & Gas", icon: FaOilWell },
+    { name: "Real Estate", icon: FaHome },
+    { name: "Restaurants", icon: FaUtensils },
+    { name: "Sports & Fitness", icon: FaDumbbell },
+    { name: "Transportation", icon: FaTruck },
+    { name: "Travel & Tourism", icon: FaPlane },
+  ],
+},
   {
-    name: "By industry",
-    items: [
-      "Agriculture",
-      "Architecture",
-      "Automotive",
-      "B2B Services",
-      "Construction",
-      "Consumer Goods",
-      "Dental",
-      "Ecommerce",
-      "Education Institutions",
-      "Fashion Retail",
-      "Fintech",
-      "Food & Beverages",
-      "Gambling",
-      "Health & Wellness",
-      "Healthcare & Hospital",
-      "Insurance",
-      "IT",
-      "Legal Services",
-      "Logistics",
-      "Manufacturing",
-      "Media & Entertainment",
-      "Non-profits",
-      "Oil & Gas",
-      "Real Estate",
-      "Restaurants",
-      "Sports & Fitness",
-      "Transportation",
-      "Travel & Tourism",
-    ],
-  },
-  {
-    name: "By country",
-    items: [
-      "India",
-      "South Korea",
-      "United States",
-      "United Kingdom",
-      "Australia",
-      "Singapore",
-      "Canada",
-      "Germany",
-      "New Zealand",
-      "France",
-      "Brazil",
-      "Netherlands",
-      "Italy",
-      "Norway",
-      "Spain",
-      "Sweden",
-      "UAE",
-    ],
-  },
+  name: "By country",
+  items: [
+    { name: "India", flag: "https://flagcdn.com/in.svg" },
+    { name: "South Korea", flag: "https://flagcdn.com/kr.svg" },
+    { name: "United States", flag: "https://flagcdn.com/us.svg" },
+    { name: "United Kingdom", flag: "https://flagcdn.com/gb.svg" },
+    { name: "Australia", flag: "https://flagcdn.com/au.svg" },
+    { name: "Singapore", flag: "https://flagcdn.com/sg.svg" },
+    { name: "Canada", flag: "https://flagcdn.com/ca.svg" },
+    { name: "Germany", flag: "https://flagcdn.com/de.svg" },
+    { name: "New Zealand", flag: "https://flagcdn.com/nz.svg" },
+    { name: "France", flag: "https://flagcdn.com/fr.svg" },
+    { name: "Brazil", flag: "https://flagcdn.com/br.svg" },
+    { name: "Netherlands", flag: "https://flagcdn.com/nl.svg" },
+    { name: "Italy", flag: "https://flagcdn.com/it.svg" },
+    { name: "Norway", flag: "https://flagcdn.com/no.svg" },
+    { name: "Spain", flag: "https://flagcdn.com/es.svg" },
+    { name: "Sweden", flag: "https://flagcdn.com/se.svg" },
+    { name: "UAE", flag: "https://flagcdn.com/ae.svg" },
+  ],
+},
   {
     name: "By size",
     items: [
@@ -705,7 +736,23 @@ const SectionHeading = ({
       </p>
     )}
   </div>
-);
+); 
+type CountryItem = {
+  name: string;
+  flag: string;
+};
+
+type IndustryItem = {
+  name: string;
+  icon: React.ComponentType<{ size?: number; className?: string }>;
+};
+
+type CategoryItem = string | CountryItem | IndustryItem;
+
+type ServiceCategory = {
+  name: string;
+  items: CategoryItem[];
+};
 
 export const HomeDirect = () => {
   const [activeCategory, setActiveCategory] = useState(0);
@@ -768,7 +815,7 @@ export const HomeDirect = () => {
             Top rated performance & growth marketing agency in India
           </div>
 
-          <h1 className="text-4xl font-black leading-[1.15] tracking-tight md:text-6xl lg:text-7xl">
+          <h2 className="text-4xl font-black leading-[1.15] tracking-tight md:text-6xl lg:text-7xl">
             Grow Your Business
             <br />
             With{" "}
@@ -777,7 +824,7 @@ export const HomeDirect = () => {
             </span>
             <br />
             Marketing
-          </h1>
+          </h2>
 
           <p className="mx-auto mt-7 max-w-3xl text-base leading-8 text-purple-100/80 md:text-lg">
             QuikSEO combines search engine optimization, paid campaigns and web
@@ -872,48 +919,92 @@ export const HomeDirect = () => {
       </section>
 
       {/* ================= CATEGORY DISCOVERY ================= */}
-      <section className="border-b border-slate-100 bg-white px-5 py-12">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-8 flex flex-wrap justify-center gap-3">
-            {serviceCategories.map((category, index) => (
-              <button
-                key={category.name}
-                onClick={() => setActiveCategory(index)}
-                className={`rounded-full px-6 py-3 text-sm font-bold transition ${
-                  activeCategory === index
-                    ? "bg-purple-600 text-white shadow-lg shadow-purple-200"
-                    : "bg-slate-100 text-slate-600 hover:bg-purple-50 hover:text-purple-700"
-                }`}
-              >
-                {category.name}
-              </button>
-            ))}
-          </div>
+      
+      
+<section className="border-b border-slate-100 bg-white px-5 py-12">
+  <div className="mx-auto max-w-7xl">
 
-          <div className="flex flex-wrap justify-center gap-3">
-            {serviceCategories[activeCategory].items.map((item, index) => {
-              const Icon =
-                activeCategory === 0
-                  ? categoryIcon[index] || Globe
-                  : activeCategory === 1
-                    ? Building2
-                    : activeCategory === 2
-                      ? Globe
-                      : Users;
+    {/* Category Tabs */}
+    <div className="mb-8 flex flex-wrap justify-center gap-3">
+      {serviceCategories.map((category, index) => (
+        <button
+          key={category.name}
+          onClick={() => setActiveCategory(index)}
+          className={`rounded-full px-6 py-3 text-sm font-bold transition ${
+            activeCategory === index
+              ? "bg-purple-600 text-white shadow-lg shadow-purple-200"
+              : "bg-slate-100 text-slate-600 hover:bg-purple-50 hover:text-purple-700"
+          }`}
+        >
+          {category.name}
+        </button>
+      ))}
+    </div>
 
-              return (
-                <span
-                  key={item}
-                  className="inline-flex items-center gap-2 rounded-full border border-purple-100 bg-purple-50/50 px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-purple-400 hover:bg-purple-100 hover:text-purple-700"
-                >
-                  <Icon size={16} className="text-purple-600" />
-                  {item}
-                </span>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+    {/* Category Items */}
+    <div className="flex flex-wrap justify-center gap-3">
+      {serviceCategories[activeCategory].items.map((item, index) => {
+
+        // Check item type
+        const isString = typeof item === "string";
+        const isCountry = !isString && "flag" in item;
+        const isIndustry = !isString && "icon" in item;
+
+        // Get item name
+        const itemName = isString ? item : item.name;
+
+        // Default icons for normal string categories
+        const DefaultIcon =
+          activeCategory === 0
+            ? categoryIcon[index] || Globe
+            : activeCategory === 1
+              ? Building2
+              : activeCategory === 2
+                ? Globe
+                : Users;
+
+        // Industry icon
+        const IndustryIcon = isIndustry ? item.icon : null;
+
+        return (
+          <span
+            key={itemName}
+            className="inline-flex items-center gap-2 rounded-full border border-purple-100 bg-purple-50/50 px-4 py-3 text-sm font-medium text-slate-700 transition hover:border-purple-400 hover:bg-purple-100 hover:text-purple-700"
+          >
+            {/* Country Flag */}
+            {isCountry ? (
+              <img
+                src={item.flag}
+                alt={`${item.name} flag`}
+                className="h-4 w-6 rounded-sm object-cover"
+              />
+            ) : isIndustry && IndustryIcon ? (
+
+              /* Industry Icon */
+              <IndustryIcon
+                size={16}
+                className="shrink-0 text-purple-600"
+              />
+
+            ) : (
+
+              /* Default Category Icon */
+              <DefaultIcon
+                size={16}
+                className="shrink-0 text-purple-600"
+              />
+            )}
+
+            <span>{itemName}</span>
+          </span>
+        );
+      })}
+    </div>
+
+  </div>
+</section>
+
+
 
       {/* ================= TECHNOLOGY SLIDER ================= */}
       <section className="overflow-hidden border-b border-slate-100 bg-white py-12">
