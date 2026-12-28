@@ -1,7 +1,6 @@
 
 import { useState } from "react";
-import { Link } from "wouter";
-// import { Globe, Building2, Users } from "lucide-react";
+import { Link } from "wouter"; 
 import {
   Activity,
   ArrowRight,
