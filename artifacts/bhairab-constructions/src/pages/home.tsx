@@ -141,6 +141,9 @@ export default function Home() {
               interiors, and final handover — we deliver uncompromising quality
               and luxury.
             </p>
+            <p className="text-lg md:text-xl text-white/90 mb-10 max-w-2xl leading-relaxed">
+              Grow Your Business With AI-Powered Marketing
+            </p>
             <div className="flex flex-wrap gap-4">
               <Link
                 href="/get-quote"
