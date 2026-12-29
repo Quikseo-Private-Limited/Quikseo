@@ -15,6 +15,13 @@ import { Link } from "wouter";
 import { CalendarDays, Sparkles } from "lucide-react";
 
 import aboutImg from "@assets/generated_images/about-construction.jpg";
+
+const SuccessStories = "https://quikseo.in/assets/img/all-images/smart-digital-strategies.jpg";
+// const  aboutImg  = "https://quikseo.in/assets/img/all-images/image-of-man.png";
+import FinalCTA from "./components/FinalCTA";
+import AboutProcessTabs from "./components/AboutProcessTabs";
+import AboutSideTabs from "./components/AboutSideTabs";
+import AboutStatsSection from "./components/AboutStatsSection";
 const journeyData = [
   {
     year: "2014",
@@ -185,6 +192,8 @@ export default function About() {
           </div>
         </div>
       </div>
+
+
       <section className="relative overflow-hidden bg-[#0B0B0D] py-20 md:py-28">
         {/* Background Decoration */}
         <div className="absolute top-0 right-0 w-72 h-72 bg-[#E63946]/10 blur-[120px] rounded-full pointer-events-none" />
@@ -273,7 +282,11 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      <AboutStatsSection/>
       {/* Vision & Mission */}
+      <AboutProcessTabs/>
+
 
       <section className="py-20 bg-muted mt-20">
         <div className="container mx-auto px-4 lg:px-8">
@@ -385,6 +398,7 @@ export default function About() {
           </div>
         </div>
       </section>
+      <AboutSideTabs />
 
       <section className="py-20 mt-20 bg-[#f8f9ff] overflow-hidden">
         <div className="container mx-auto px-4 lg:px-8">
@@ -413,7 +427,7 @@ export default function About() {
             <div className="lg:col-span-5 lg:sticky lg:top-24">
               <div className="relative">
                 <img
-                  src="/images/years-of-digital-excellence.jpg"
+                  src={SuccessStories}
                   alt="Years of digital excellence"
                   className="w-full h-[450px] md:h-[600px] object-cover rounded-3xl shadow-2xl"
                 />
@@ -508,16 +522,8 @@ export default function About() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 text-center">
-        <div className="container mx-auto px-4">
-          <h2 className="text-2xl font-heading font-bold mb-6">
-            Want to work with the best team?
-          </h2>
-          <Button asChild size="lg" className="rounded-full">
-            <Link href="/contact">Get In Touch Today</Link>
-          </Button>
-        </div>
-      </section>
+      <FinalCTA />
+       
     </div>
   );
 }

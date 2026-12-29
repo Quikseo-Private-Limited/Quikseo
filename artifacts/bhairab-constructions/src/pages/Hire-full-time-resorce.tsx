@@ -14,10 +14,14 @@ import {
   Plane,
   GraduationCap,
   Code2,
-  Palette,
+  Palette, 
+  ShieldCheck,
+  Users,
+  Award,
+  Rocket,
 } from "lucide-react";
-
-import aboutImg from "@assets/generated_images/about-construction.jpg";
+const aboutImg = "https://quikseo.in/assets/img/all-images/technology-img.png";
+import FinalCTA from "./components/FinalCTA";
 
 const processSteps = [
   {
@@ -107,6 +111,45 @@ const resourceCategories = [
     description: "Shopify, WooCommerce, Amazon and ecommerce growth experts.",
   },
 ];
+const benefits = [
+  {
+    icon: TrendingUp,
+    title: "Cost-Effective Hiring",
+    description:
+      "Reduce recruitment expenses, training costs, and operational overhead while getting access to experienced professionals.",
+  },
+  {
+    icon: Link2,
+    title: "Natural Contextual Backlinks",
+    description:
+      "Earn editorial backlinks placed naturally within high-quality, niche-relevant website content.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Stronger Domain Authority",
+    description:
+      "Build a powerful backlink profile that strengthens your website authority and trust signals.",
+  },
+  {
+    icon: Users,
+    title: "Expanded Brand Reach",
+    description:
+      "Reach targeted audiences through industry blogs, online publications, and authority websites.",
+  },
+  {
+    icon: Award,
+    title: "Improved Brand Credibility",
+    description:
+      "Get featured on trusted websites that enhance your online reputation and industry credibility.",
+  },
+  {
+    icon: Rocket,
+    title: "Long-Term Business Growth",
+    description:
+      "Build a dedicated team that supports sustainable business growth and long-term project success.",
+  },
+];
+
 interface SectionHeadingProps {
   tag: string;
   title: string;
@@ -134,7 +177,7 @@ export const HireFullTimeResource = () => {
   return (
     <>
       <div>
-        <div>HireFullTimeResource</div>
+        {/* <div>HireFullTimeResource</div> */}
         <div className="flex flex-col w-full pb-20">
           {/* Hero Banner */}
           <div className="bg-primary pt-24 pb-32 text-center relative overflow-hidden">
@@ -228,6 +271,90 @@ export const HireFullTimeResource = () => {
           </section>
 
           <br />
+          <section className="w-full py-16 lg:py-20">
+      <div className="container mx-auto px-4">
+        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
+
+          {/* Content */}
+          <div className="lg:col-span-8">
+            <div className="service-content">
+
+              <span className="inline-block text-sm font-semibold uppercase tracking-wider text-primary mb-4">
+                Premium Dedicated Resource Solutions
+              </span>
+
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-5">
+                Key Benefits of{" "}
+                <span className="text-primary">
+                  Hiring Full-Time Dedicated Resources
+                </span>
+              </h2>
+
+              <h4 className="text-xl md:text-2xl font-semibold mb-4">
+                Scale Faster With Experienced Professionals
+              </h4>
+
+              <p className="text-base leading-7 text-gray-600 mb-8">
+                Hiring dedicated full-time resources gives your business
+                access to experienced professionals while reducing recruitment
+                costs, training time, and operational overhead. Build a
+                flexible team that supports long-term business growth and
+                project success.
+              </p>
+
+              {/* Benefits Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                {benefits.map((benefit, index) => {
+                  const BenefitIcon = benefit.icon;
+
+                  return (
+                    <div
+                      key={benefit.title}
+                      className="flex items-start gap-4 p-5 rounded-xl border border-gray-200 bg-white hover:shadow-lg transition-all duration-300"
+                    >
+                      {/* Icon */}
+                      <div className="shrink-0 w-12 h-12 flex items-center justify-center rounded-lg bg-primary/10 text-primary">
+                        <BenefitIcon size={24} strokeWidth={2} />
+                      </div>
+
+                      {/* Content */}
+                      <div>
+                        <h4 className="text-lg font-semibold mb-2">
+                          {benefit.title}
+                        </h4>
+
+                        <p className="text-sm leading-6 text-gray-600">
+                          {benefit.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+
+              </div>
+            </div>
+          </div>
+
+          {/* Image */}
+          <div className="lg:col-span-4">
+            <div className="relative flex items-center justify-center">
+
+              <img
+                src="https://quikseo.in/assets/img/all-images/hire%20full%20time.png"
+                alt="Hire Full Time Dedicated Resources"
+                loading="lazy"
+                className="relative z-10 w-full max-w-md h-auto object-contain"
+              />
+
+              
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
           <br />
 
           <section className="hire-resources-section hire-categories-section">
@@ -260,6 +387,8 @@ export const HireFullTimeResource = () => {
               </div>
             </div>
           </section>
+
+          <FinalCTA />
         </div>
       </div>
     </>

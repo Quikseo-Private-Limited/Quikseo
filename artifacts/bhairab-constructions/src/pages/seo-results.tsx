@@ -3,6 +3,7 @@ import { ArrowRight, Quote, Star, ChartNoAxesCombined } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import aboutImg from "@assets/generated_images/about-construction.jpg";
+import FinalCTA from "./components/FinalCTA";
 
 const rankingCategories = [
   {
@@ -176,6 +177,9 @@ export const SeoResults = () => {
               </div>
             </div>
           </section>
+           {/* CTA */}
+          <FinalCTA />
+
         </div>
       </div>
     </>

@@ -16,6 +16,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import aboutImg from "@assets/generated_images/about-construction.jpg";
+import FinalCTA from "./components/FinalCTA";
 const testimonials = [
   {
     text: "We’re seeing consistent growth in new visitors and daily signups, thanks to the strategic SEO efforts delivered by the dedicated Quikseo development and digital marketing team.",
@@ -80,82 +81,7 @@ const Testimonials = () => {
             </div>
           </div>
 
-          <div className="container mx-auto px-4 lg:px-8 -mt-16 relative z-20">
-            <div className="bg-white rounded-xl shadow-xl p-8 lg:p-12">
-              <div className="flex flex-col lg:flex-row gap-12 items-center">
-                <div className="lg:w-1/2">
-                  <img
-                    src={aboutImg}
-                    alt="Engineers at construction site"
-                    className="rounded-lg shadow-md w-full h-[400px] object-cover"
-                  />
-                </div>
-                <div className="lg:w-1/2">
-                  <span className="text-secondary font-semibold tracking-wider uppercase text-sm mb-2 block">
-                    ABOUT OUR AGENCY
-                  </span>
-                  <h2 className="text-3xl font-heading font-bold text-primary mb-6">
-                    Helping Brands Grow Faster Through Smart Digital Strategies
-                  </h2>
-                  <p className="text-muted-foreground mb-6 leading-relaxed">
-                    We combine creativity, technology, and performance marketing
-                    to build brands that stand out online.
-                  </p>
-                  <p className="text-muted-foreground mb-8 leading-relaxed">
-                    At Quikseo, we help businesses increase visibility, generate
-                    qualified leads, and achieve measurable growth through
-                    innovative digital marketing and web solutions. Our team
-                    focuses on delivering strategies that create long-term
-                    business success.
-                  </p>
-                  <p className="text-muted-foreground mb-8 leading-relaxed">
-                    From SEO and paid advertising to web design and development,
-                    we provide customized solutions tailored to your goals.
-                    Every project is driven by data, creativity, and a
-                    commitment to achieving real results.
-                  </p>
-                  <div className="grid grid-cols-2 gap-4">
-                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-secondary" />
-                      <span className="font-medium text-sm">
-                        Performance-Driven Strategies
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-secondary" />
-                      <span className="font-medium text-sm">
-                        Experienced Digital Experts
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-secondary" />
-                      <span className="font-medium text-sm">
-                        Full-Service Digital Solutions
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-secondary" />
-                      <span className="font-medium text-sm">
-                        Creative Brand Growth
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-secondary" />
-                      <span className="font-medium text-sm">
-                        ROI-Focused Campaigns
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-secondary" />
-                      <span className="font-medium text-sm">
-                        Scalable Business Growth
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+           
 
           {/* Testimonials */}
           <section className="relative overflow-hidden bg-[#000000] py-20 md:py-28">
@@ -287,16 +213,7 @@ const Testimonials = () => {
           </section>
 
           {/* CTA */}
-          <section className="py-16 text-center">
-            <div className="container mx-auto px-4">
-              <h2 className="text-2xl font-heading font-bold mb-6">
-                Want to work with the best team?
-              </h2>
-              <Button asChild size="lg" className="rounded-full">
-                <Link href="/contact">Get In Touch Today</Link>
-              </Button>
-            </div>
-          </section>
+          <FinalCTA />
         </div>
       </div>
     </>
